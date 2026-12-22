@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hierarchy>
+  <node text="AI应用工程师" resource-id="com.hpbr.bosszhipin:id/tv_job_name" />
+  <node text="职位描述" />
+  <node text="负责 Agent 工作流开发" />
+  <node text="立即沟通" resource-id="com.hpbr.bosszhipin:id/btn_chat" />
+</hierarchy>

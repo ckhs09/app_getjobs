@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hierarchy>
+  <node text="AI应用工程师" resource-id="com.hpbr.bosszhipin:id/et_search" />
+  <node text="搜索" resource-id="com.hpbr.bosszhipin:id/tv_search" />
+  <node text="历史搜索" />
+  <node text="搜索发现" />
+  <node text="大模型应用" />
+</hierarchy>

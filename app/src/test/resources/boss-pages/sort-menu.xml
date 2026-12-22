@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hierarchy>
+  <node text="排序" />
+  <node text="综合排序" />
+  <node text="最新优先" />
+  <node text="距离优先" />
+</hierarchy>

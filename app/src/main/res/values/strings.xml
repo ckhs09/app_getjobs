@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">求职新岗助手</string>
+    <string name="accessibility_service_name">求职新岗助手 · BOSS 自动沟通</string>
+    <string name="accessibility_service_description">仅在 BOSS 直聘中读取当前页面，并按你的筛选规则点击“最新”和发起沟通。</string>
+</resources>

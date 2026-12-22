@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hierarchy>
+  <node text="AI应用工程师" resource-id="com.hpbr.bosszhipin:id/tv_search_hint" />
+  <node text="杭州" />
+  <node text="最新优先" />
+  <node text="筛选·2" />
+  <node text="AI应用工程师" resource-id="com.hpbr.bosszhipin:id/tv_position_name" />
+  <node text="10-15K" resource-id="com.hpbr.bosszhipin:id/tv_salary_statue" />
+  <node text="在校/应届" />
+  <node text="本科" />
+</hierarchy>

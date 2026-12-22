@@ -1,0 +1,49 @@
+{
+  "project": "app_getjobs",
+  "source_exact": [
+    "LICENSE",
+    "NOTICE",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "CHANGELOG.md",
+    "README.md",
+    "RELEASING.md",
+    "build.gradle",
+    "settings.gradle",
+    "gradle.properties",
+    "gradlew",
+    "gradlew.bat",
+    ".gitignore",
+    "app/build.gradle",
+    "app/proguard-rules.pro",
+    "app/src/main/AndroidManifest.xml",
+    "gradle/wrapper/gradle-wrapper.jar",
+    "gradle/wrapper/gradle-wrapper.properties"
+  ],
+  "source_trees": {
+    "app/src/main/java": [
+      ".java"
+    ],
+    "app/src/main/res": [
+      ".xml"
+    ],
+    "app/src/test/java": [
+      ".java"
+    ],
+    "app/src/test/resources": [
+      ".xml"
+    ]
+  },
+  "shared_exact": [
+    "PUBLIC_DISTRIBUTION.md",
+    "config/ai.example.json",
+    "scripts/public-policy.json",
+    "scripts/public_package.py",
+    "scripts/test_public_package.py",
+    "AI_WORKBENCH.md"
+  ],
+  "artifact": "app/build/outputs/apk/release/app-release-unsigned.apk",
+  "artifact_kind": "apk"
+}

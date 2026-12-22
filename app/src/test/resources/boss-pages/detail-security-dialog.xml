@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic verification overlay; job controls may remain in the background. -->
+<hierarchy>
+  <node text="秋招安全测试工程师—广州" resource-id="com.hpbr.bosszhipin:id/tv_job_name" />
+  <node text="职位描述" />
+  <node resource-id="com.hpbr.bosszhipin:id/ll_textmodule">
+    <node text="负责安全验证功能测试" resource-id="com.hpbr.bosszhipin:id/tv_description" />
+  </node>
+  <node text="立即沟通" resource-id="com.hpbr.bosszhipin:id/btn_chat" />
+  <node class="android.app.Dialog">
+    <node text="请完成安全验证" resource-id="com.hpbr.bosszhipin:id/tv_description" />
+    <node text="请拖动滑块完成拼图" />
+  </node>
+</hierarchy>

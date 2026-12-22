@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic regression case using resource IDs observed in device detail pages. -->
+<hierarchy>
+  <node text="秋招安全测试工程师—广州" resource-id="com.hpbr.bosszhipin:id/tv_job_name" />
+  <node text="职位描述" />
+  <node resource-id="com.hpbr.bosszhipin:id/ll_textmodule">
+    <node resource-id="com.hpbr.bosszhipin:id/tv_description"
+          text="负责安全验证、账号异常及验证码服务的测试。&#10;示例提示：&#10;安全验证&#10;请完成安全验证&#10;请先登录&#10;今日沟通人数已达上限">
+      <node text="账号异常" />
+    </node>
+  </node>
+  <node text="立即沟通" resource-id="com.hpbr.bosszhipin:id/btn_chat" />
+</hierarchy>

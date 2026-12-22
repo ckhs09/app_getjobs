@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hierarchy>
+  <node text="筛选·2" />
+  <node text="职位类型（单选）" />
+  <node text="经验要求" />
+  <node text="学历要求" />
+  <node text="清除" />
+  <node text="确定" />
+</hierarchy>
